@@ -36,7 +36,7 @@ The central comparison and its written finding are at the top of Tab 2 and in `0
 ```bash
 python -m venv .venv
 .venv\Scripts\Activate.ps1          # Windows   (macOS/Linux: source .venv/bin/activate)
-pip install -r requirements.txt
+pip install -r requirements-notebooks.txt   # notebooks + app (requirements.txt alone is enough for just the app)
 ```
 
 Run the notebooks in `notebooks/` in order, top to bottom, in VS Code or Jupyter with the `.venv` kernel:
@@ -63,7 +63,8 @@ Tab 2 only needs `data/tesla_deaths_clean.csv` (run notebook 07). Tab 1 needs th
 
 ```
 app.py                 Streamlit app (Tab 1 detection, Tab 2 dashboard)
-requirements.txt       dependencies
+requirements.txt       app / Streamlit Cloud dependencies
+requirements-notebooks.txt  adds what the notebooks need
 notebooks/             01 to 07 (+ common.py: paths and the shared tf.data pipeline)
 models/best_model.keras  the deployed detector (or its Hugging Face Hub link)
 data/tesla_deaths_clean.csv  the only data file the app reads
@@ -73,4 +74,4 @@ sample_images/         demo images for Tab 1
 
 ## Deploy
 
-Push to a public GitHub repo, then on Streamlit Community Cloud pick the repo, branch `main`, file `app.py`, Python 3.11. Use the cloud swaps listed at the bottom of `requirements.txt`. A model file over 100 MB cannot go to GitHub: upload it to the Hugging Face Hub and set `HF_REPO` in `app.py`.
+Push to a public GitHub repo, then on Streamlit Community Cloud pick the repo, branch `main`, file `app.py`, Python 3.11. `requirements.txt` is already cloud-safe (headless OpenCV, CPU TensorFlow). A model file over 100 MB cannot go to GitHub: upload it to the Hugging Face Hub and set `HF_REPO` in `app.py`.
