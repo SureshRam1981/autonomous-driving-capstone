@@ -105,7 +105,7 @@ def render_tab1():
     cfg_path = ROOT / "outputs" / "best_model.json"
     names_path = ROOT / "outputs" / "class_names.json"
     if not (cfg_path.exists() and names_path.exists()):
-        st.warning("The detector is not ready yet: run notebooks 01 to 05 first (they create the model and class list).")
+        st.warning("The detector is not ready yet: run notebooks 01 to 06 first (they create the model and class list).")
         return
     cfg = json.loads(cfg_path.read_text())
     class_names = json.loads(names_path.read_text())

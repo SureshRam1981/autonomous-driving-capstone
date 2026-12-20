@@ -1,0 +1,3 @@
+model,epochs_run,best_val_loss,training_minutes,parameters
+Approach 1: custom CNN,6,1.77617,71.0,459983
+Approach 2: MobileNetV2,25,1.18561,103.9,2589775
