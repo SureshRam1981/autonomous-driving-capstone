@@ -1,0 +1,295 @@
+case_id,year,date,country,state,deaths,tesla_driver,tesla_occupant,other_vehicle,cyclist_ped,tsla_cyclist_ped,model,autopilot_claimed,verified_ap_deaths,verified_ap_sgo_deaths,autopilot_group,occupant_died,vru_died,occupant_and_vru_died,other_vehicle_died,multi_fatality,weekday,month,year_month
+294,2023,2023-01-17,USA,CA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Tuesday,1,2023-01
+293,2023,2023-01-07,Canada,Outside USA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Saturday,1,2023-01
+292,2023,2023-01-07,USA,WA,1,0,1,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Saturday,1,2023-01
+291,2022,2022-12-22,USA,GA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Thursday,12,2022-12
+290,2022,2022-12-19,Canada,Outside USA,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Monday,12,2022-12
+289,2022,2022-12-18,USA,CA,1,0,1,0,0,0,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Sunday,12,2022-12
+288,2022,2022-12-17,USA,CA,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Saturday,12,2022-12
+287,2022,2022-12-11,USA,CA,1,1,0,0,0,0,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Sunday,12,2022-12
+286,2022,2022-12-11,USA,MO,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Sunday,12,2022-12
+285,2022,2022-12-06,Canada,Outside USA,1,1,0,0,0,0,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Tuesday,12,2022-12
+284,2022,2022-11-28,China,Outside USA,2,0,0,2,0,0,Y,0,0,0,No Autopilot claim,False,False,False,True,True,Monday,11,2022-11
+283,2022,2022-11-27,USA,CA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Sunday,11,2022-11
+282,2022,2022-11-26,USA,AR,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Saturday,11,2022-11
+281,2022,2022-11-18,China,Outside USA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Friday,11,2022-11
+280,2022,2022-11-12,Mexico,Outside USA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Saturday,11,2022-11
+279,2022,2022-11-12,USA,CA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Saturday,11,2022-11
+278,2022,2022-11-11,USA,CA,1,0,1,0,0,0,Unknown,1,0,0,"Claimed, not verified",True,False,False,False,False,Friday,11,2022-11
+277,2022,2022-11-05,China,Outside USA,2,0,0,1,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,True,True,Saturday,11,2022-11
+276,2022,2022-11-04,USA,IL,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Friday,11,2022-11
+275,2022,2022-10-19,USA,CA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Wednesday,10,2022-10
+274,2022,2022-10-18,USA,FL,4,1,1,2,0,2,Unknown,0,0,0,No Autopilot claim,True,False,False,True,True,Tuesday,10,2022-10
+273,2022,2022-10-12,UK,Outside USA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Wednesday,10,2022-10
+272,2022,2022-10-09,USA,CA,1,0,1,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Sunday,10,2022-10
+271,2022,2022-10-01,USA,FL,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Saturday,10,2022-10
+270,2022,2022-09-18,USA,SC,2,1,1,0,0,2,Unknown,0,0,0,No Autopilot claim,True,False,False,False,True,Sunday,9,2022-09
+269,2022,2022-09-18,USA,MD,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Sunday,9,2022-09
+268,2022,2022-09-16,USA,GA,1,0,0,0,1,1,Unknown,1,0,0,"Claimed, not verified",False,True,False,False,False,Friday,9,2022-09
+267,2022,2022-09-13,USA,CA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Tuesday,9,2022-09
+266,2022,2022-09-12,USA,NY,1,1,0,0,0,0,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Monday,9,2022-09
+265,2022,2022-09-07,USA,CA,1,1,0,0,0,0,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Wednesday,9,2022-09
+264,2022,2022-08-30,USA,CA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Tuesday,8,2022-08
+263,2022,2022-08-26,USA,FL,1,0,0,1,0,0,3,0,1,1,Verified Autopilot,False,False,False,True,False,Friday,8,2022-08
+262,2022,2022-08-24,USA,MA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Wednesday,8,2022-08
+261,2022,2022-08-23,USA,SC,2,0,0,2,0,0,3,0,2,2,Verified Autopilot,False,False,False,True,True,Tuesday,8,2022-08
+260,2022,2022-08-21,UK,Outside USA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Sunday,8,2022-08
+259,2022,2022-08-20,USA,FL,1,1,0,0,0,1,S,0,0,0,No Autopilot claim,True,False,False,False,False,Saturday,8,2022-08
+258,2022,2022-08-20,USA,FL,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Saturday,8,2022-08
+257,2022,2022-08-16,Germany,Outside USA,3,0,0,0,0,3,Unknown,0,0,0,No Autopilot claim,False,False,False,False,True,Tuesday,8,2022-08
+256,2022,2022-08-14,USA,CA,4,1,3,0,0,4,Unknown,0,0,0,No Autopilot claim,True,False,False,False,True,Sunday,8,2022-08
+255,2022,2022-08-14,Finland,Outside USA,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Sunday,8,2022-08
+254,2022,2022-08-02,USA,FL,1,0,0,0,1,1,3,0,0,0,No Autopilot claim,False,True,False,False,False,Tuesday,8,2022-08
+253,2022,2022-07-27,Canada,Outside USA,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Wednesday,7,2022-07
+252,2022,2022-07-27,USA,ME,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Wednesday,7,2022-07
+251,2022,2022-07-24,USA,UT,1,0,0,1,0,0,3,1,1,1,Verified Autopilot,False,False,False,True,False,Sunday,7,2022-07
+250,2022,2022-07-16,USA,PA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Saturday,7,2022-07
+249,2022,2022-07-12,China,Outside USA,2,0,0,0,2,2,Y,0,0,0,No Autopilot claim,False,True,False,False,True,Tuesday,7,2022-07
+248,2022,2022-07-08,USA,CA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Friday,7,2022-07
+247,2022,2022-07-08,USA,HI,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Friday,7,2022-07
+246,2022,2022-07-07,USA,CA,1,0,0,1,0,0,Y,1,1,1,Verified Autopilot,False,False,False,True,False,Thursday,7,2022-07
+245,2022,2022-07-06,USA,FL,2,1,1,0,0,2,Unknown,2,2,2,Verified Autopilot,True,False,False,False,True,Wednesday,7,2022-07
+244,2022,2022-07-05,USA,GA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Tuesday,7,2022-07
+243,2022,2022-06-26,USA,CA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Sunday,6,2022-06
+242,2022,2022-06-20,USA,AL,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Monday,6,2022-06
+241,2022,2022-06-20,USA,PA,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Monday,6,2022-06
+240,2022,2022-06-20,Canada,Outside USA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Monday,6,2022-06
+239,2022,2022-06-19,USA,MI,2,1,1,0,0,2,Unknown,0,0,0,No Autopilot claim,True,False,False,False,True,Sunday,6,2022-06
+238,2022,2022-06-17,USA,CA,2,1,1,0,0,2,Unknown,0,0,0,No Autopilot claim,True,False,False,False,True,Friday,6,2022-06
+237,2022,2022-06-14,USA,CA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Tuesday,6,2022-06
+236,2022,2022-06-13,USA,CA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Monday,6,2022-06
+235,2022,2022-06-07,USA,CA,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Tuesday,6,2022-06
+234,2022,2022-06-03,USA,NV,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Friday,6,2022-06
+233,2022,2022-05-28,USA,NY,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Saturday,5,2022-05
+232,2022,2022-05-28,USA,OR,2,1,0,1,0,1,Y,0,0,0,No Autopilot claim,True,False,False,True,True,Saturday,5,2022-05
+231,2022,2022-05-28,USA,CA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Saturday,5,2022-05
+230,2022,2022-05-25,USA,OR,1,0,1,0,0,1,S,0,0,0,No Autopilot claim,True,False,False,False,False,Wednesday,5,2022-05
+229,2022,2022-05-23,USA,AZ,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Monday,5,2022-05
+228,2022,2022-05-21,China,Outside USA,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Saturday,5,2022-05
+227,2022,2022-05-19,USA,NJ,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Thursday,5,2022-05
+226,2022,2022-05-19,USA,NJ,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Thursday,5,2022-05
+225,2022,2022-05-18,USA,CA,1,0,0,0,1,1,3,1,0,1,"Claimed, not verified",False,True,False,False,False,Wednesday,5,2022-05
+224,2022,2022-05-17,USA,CO,1,1,0,0,0,1,3,1,0,1,"Claimed, not verified",True,False,False,False,False,Tuesday,5,2022-05
+223,2022,2022-05-12,Australia,Outside USA,1,0,0,0,1,1,X,0,0,0,No Autopilot claim,False,True,False,False,False,Thursday,5,2022-05
+222,2022,2022-05-11,USA,CA,3,1,2,0,0,3,S,1,0,0,"Claimed, not verified",True,False,False,False,True,Wednesday,5,2022-05
+221,2022,2022-05-07,USA,UT,2,0,0,2,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,True,Saturday,5,2022-05
+220,2022,2022-05-01,USA,PA,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Sunday,5,2022-05
+219,2022,2022-04-29,USA,NC,1,1,0,0,0,0,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Friday,4,2022-04
+218,2022,2022-04-14,USA,FL,1,0,0,1,0,0,Y,1,0,1,"Claimed, not verified",False,False,False,True,False,Thursday,4,2022-04
+217,2022,2022-04-10,UK,Outside USA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Sunday,4,2022-04
+216,2022,2022-04-08,Netherlands,Outside USA,1,0,0,0,0,1,Unknown,0,0,0,No Autopilot claim,False,False,False,False,False,Friday,4,2022-04
+215,2022,2022-03-26,USA,CA,1,0,0,0,0,1,Unknown,1,0,1,"Claimed, not verified",False,False,False,False,False,Saturday,3,2022-03
+214,2022,2022-03-21,USA,CA,2,0,0,2,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,True,Monday,3,2022-03
+213,2022,2022-03-20,USA,CA,2,1,0,1,0,1,3,0,0,0,No Autopilot claim,True,False,False,True,True,Sunday,3,2022-03
+212,2022,2022-03-14,USA,CA,2,1,1,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,True,Monday,3,2022-03
+211,2022,2022-03-14,USA,FL,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Monday,3,2022-03
+210,2022,2022-03-13,Switzerland,Outside USA,1,0,0,1,0,1,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Sunday,3,2022-03
+209,2022,2022-03-12,USA,NY,1,1,0,0,0,1,S,0,0,0,No Autopilot claim,True,False,False,False,False,Saturday,3,2022-03
+208,2022,2022-03-07,China,Outside USA,1,0,0,0,1,1,Unknown,1,0,0,"Claimed, not verified",False,True,False,False,False,Monday,3,2022-03
+207,2022,2022-03-07,USA,CA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Monday,3,2022-03
+206,2022,2022-03-05,USA,CA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Saturday,3,2022-03
+205,2022,2022-02-28,USA,ID,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Monday,2,2022-02
+204,2022,2022-02-27,USA,MO,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Sunday,2,2022-02
+203,2022,2022-02-12,USA,CA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Saturday,2,2022-02
+202,2022,2022-02-07,USA,FL,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Monday,2,2022-02
+201,2022,2022-01-16,USA,CA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Sunday,1,2022-01
+200,2022,2022-01-01,USA,CA,1,0,0,1,0,0,X,0,0,0,No Autopilot claim,False,False,False,True,False,Saturday,1,2022-01
+199,2022,2022-01-01,USA,CA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Saturday,1,2022-01
+198,2021,2021-12-31,USA,CA,2,1,1,0,0,2,Unknown,0,0,0,No Autopilot claim,True,False,False,False,True,Friday,12,2021-12
+197,2021,2021-12-28,USA,CA,1,0,0,1,0,0,Unknown,1,0,1,"Claimed, not verified",False,False,False,True,False,Tuesday,12,2021-12
+196,2021,2021-12-24,China,Outside USA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Friday,12,2021-12
+195,2021,2021-12-18,USA,CA,1,0,0,1,0,0,Y,0,0,0,No Autopilot claim,False,False,False,True,False,Saturday,12,2021-12
+194,2021,2021-12-11,France,Outside USA,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Saturday,12,2021-12
+193,2021,2021-12-07,USA,AZ,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Tuesday,12,2021-12
+192,2021,2021-12-07,Germany,Outside USA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Tuesday,12,2021-12
+191,2021,2021-12-02,China,Outside USA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Thursday,12,2021-12
+190,2021,2021-12-01,USA,CA,1,1,0,0,0,1,3,0,0,0,No Autopilot claim,True,False,False,False,False,Wednesday,12,2021-12
+189,2021,2021-11-29,USA,CA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Monday,11,2021-11
+188,2021,2021-11-15,USA,CA,1,0,0,0,0,1,Unknown,0,0,0,No Autopilot claim,False,False,False,False,False,Monday,11,2021-11
+187,2021,2021-11-08,USA,AZ,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Monday,11,2021-11
+186,2021,2021-11-08,USA,OH,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Monday,11,2021-11
+185,2021,2021-11-06,USA,NV,1,0,1,0,0,1,Y,0,0,0,No Autopilot claim,True,False,False,False,False,Saturday,11,2021-11
+184,2021,2021-11-04,USA,FL,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Thursday,11,2021-11
+183,2021,2021-10-28,USA,GA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Thursday,10,2021-10
+182,2021,2021-10-15,USA,AZ,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Friday,10,2021-10
+181,2021,2021-09-17,USA,IA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Friday,9,2021-09
+180,2021,2021-09-13,USA,FL,2,1,1,0,0,2,3,0,0,0,No Autopilot claim,True,False,False,False,True,Monday,9,2021-09
+179,2021,2021-09-04,China,Outside USA,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Saturday,9,2021-09
+178,2021,2021-09-04,USA,FL,2,0,1,0,1,2,S,0,0,0,No Autopilot claim,True,True,True,False,True,Saturday,9,2021-09
+177,2021,2021-08-29,USA,NY,2,1,1,0,0,2,3,0,0,0,No Autopilot claim,True,False,False,False,True,Sunday,8,2021-08
+176,2021,2021-08-26,Netherlands,Outside USA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Thursday,8,2021-08
+175,2021,2021-08-25,USA,AZ,3,0,0,3,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,True,Wednesday,8,2021-08
+174,2021,2021-08-17,USA,PA,1,1,0,0,0,1,3,0,0,0,No Autopilot claim,True,False,False,False,False,Tuesday,8,2021-08
+173,2021,2021-07-26,Netherlands,Outside USA,1,0,0,0,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,False,False,Monday,7,2021-07
+172,2021,2021-07-26,USA,NY,1,0,0,0,1,1,Unknown,1,1,1,Verified Autopilot,False,True,False,False,False,Monday,7,2021-07
+171,2021,2021-07-23,USA,GA,1,1,0,0,0,1,3,0,0,0,No Autopilot claim,True,False,False,False,False,Friday,7,2021-07
+170,2021,2021-07-21,USA,GA,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Wednesday,7,2021-07
+169,2021,2021-07-07,USA,CA,1,0,0,1,0,0,S,0,0,0,No Autopilot claim,False,False,False,True,False,Wednesday,7,2021-07
+168,2021,2021-06-29,USA,CA,2,1,0,1,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,True,True,Tuesday,6,2021-06
+167,2021,2021-06-19,USA,MI,2,1,1,0,0,2,Unknown,0,0,0,No Autopilot claim,True,False,False,False,True,Saturday,6,2021-06
+166,2021,2021-06-16,USA,FL,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Wednesday,6,2021-06
+165,2021,2021-06-16,Denmark,Outside USA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Wednesday,6,2021-06
+164,2021,2021-06-11,USA,WA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Friday,6,2021-06
+163,2021,2021-06-11,USA,NY,1,0,1,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Friday,6,2021-06
+162,2021,2021-06-01,USA,WA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Tuesday,6,2021-06
+161,2021,2021-05-26,USA,VA,4,0,0,4,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,True,Wednesday,5,2021-05
+160,2021,2021-05-15,China,Outside USA,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Saturday,5,2021-05
+159,2021,2021-05-07,China,Outside USA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Friday,5,2021-05
+158,2021,2021-05-05,USA,CA,1,1,0,0,0,1,Unknown,1,0,0,"Claimed, not verified",True,False,False,False,False,Wednesday,5,2021-05
+157,2021,2021-04-17,USA,TX,2,0,0,0,0,2,S,2,0,0,"Claimed, not verified",False,False,False,False,True,Saturday,4,2021-04
+156,2021,2021-04-17,China,Outside USA,1,0,1,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Saturday,4,2021-04
+155,2021,2021-04-16,France,Outside USA,2,0,0,0,0,2,Unknown,0,0,0,No Autopilot claim,False,False,False,False,True,Friday,4,2021-04
+154,2021,2021-04-14,USA,TX,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Wednesday,4,2021-04
+153,2021,2021-04-13,Germany,Outside USA,1,1,0,0,0,1,S,0,0,0,No Autopilot claim,True,False,False,False,False,Tuesday,4,2021-04
+152,2021,2021-04-03,USA,PA,2,1,1,0,0,2,Unknown,0,0,0,No Autopilot claim,True,False,False,False,True,Saturday,4,2021-04
+151,2021,2021-04-01,China,Outside USA,1,1,0,0,0,1,3,0,0,0,No Autopilot claim,True,False,False,False,False,Thursday,4,2021-04
+150,2021,2021-03-21,UK,Outside USA,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Sunday,3,2021-03
+149,2021,2021-03-20,Belgium,Outside USA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Saturday,3,2021-03
+148,2021,2021-03-13,UK,Outside USA,1,0,0,1,0,0,3,0,0,0,No Autopilot claim,False,False,False,True,False,Saturday,3,2021-03
+147,2021,2021-03-10,USA,CA,2,1,1,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,True,Wednesday,3,2021-03
+146,2021,2021-03-07,USA,OH,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Sunday,3,2021-03
+145,2021,2021-02-22,USA,CA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Monday,2,2021-02
+144,2021,2021-01-22,USA,AZ,2,1,1,0,0,2,Unknown,0,0,0,No Autopilot claim,True,False,False,False,True,Friday,1,2021-01
+143,2021,2021-01-21,USA,CO,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Thursday,1,2021-01
+142,2021,2021-01-15,USA,FL,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Friday,1,2021-01
+141,2021,2021-01-10,USA,UT,2,1,0,1,0,0,Unknown,0,0,0,No Autopilot claim,True,False,False,True,True,Sunday,1,2021-01
+140,2020,2020-12-18,Portugal,Outside USA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Friday,12,2020-12
+139,2020,2020-12-11,USA,FL,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Friday,12,2020-12
+138,2020,2020-12-09,South Korea,Outside USA,1,0,1,0,0,1,X,1,0,0,"Claimed, not verified",True,False,False,False,False,Wednesday,12,2020-12
+137,2020,2020-12-04,USA,CA,1,0,1,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Friday,12,2020-12
+136,2020,2020-11-16,USA,MO,1,0,0,1,0,0,Y,0,0,0,No Autopilot claim,False,False,False,True,False,Monday,11,2020-11
+135,2020,2020-10-31,USA,CA,1,0,0,1,0,0,Y,0,0,0,No Autopilot claim,False,False,False,True,False,Saturday,10,2020-10
+134,2020,2020-10-10,USA,CA,1,0,0,1,0,0,Y,0,0,0,No Autopilot claim,False,False,False,True,False,Saturday,10,2020-10
+133,2020,2020-10-07,Belgium,Outside USA,1,0,0,1,0,0,3,0,0,0,No Autopilot claim,False,False,False,True,False,Wednesday,10,2020-10
+132,2020,2020-09-17,USA,GA,1,0,0,0,1,1,3,1,0,1,"Claimed, not verified",False,True,False,False,False,Thursday,9,2020-09
+131,2020,2020-09-12,USA,CA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Saturday,9,2020-09
+130,2020,2020-09-06,USA,IL,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Sunday,9,2020-09
+129,2020,2020-09-05,China,Outside USA,2,0,0,0,2,2,X,0,0,0,No Autopilot claim,False,True,False,False,True,Saturday,9,2020-09
+128,2020,2020-08-24,USA,VA,1,0,0,1,0,0,X,0,0,0,No Autopilot claim,False,False,False,True,False,Monday,8,2020-08
+127,2020,2020-08-13,Germany,Outside USA,1,1,0,0,0,1,X,1,0,0,"Claimed, not verified",True,False,False,False,False,Thursday,8,2020-08
+126,2020,2020-08-12,USA,CA,2,1,1,0,0,1,Unknown,1,0,0,"Claimed, not verified",True,False,False,False,True,Wednesday,8,2020-08
+125,2020,2020-08-02,USA,CA,2,1,1,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,True,Sunday,8,2020-08
+124,2020,2020-07-18,USA,UT,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Saturday,7,2020-07
+123,2020,2020-06-23,USA,GA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Tuesday,6,2020-06
+122,2020,2020-06-21,Germany,Outside USA,3,0,0,3,0,0,3,1,0,0,"Claimed, not verified",False,False,False,True,True,Sunday,6,2020-06
+121,2020,2020-06-17,Canada,Outside USA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Wednesday,6,2020-06
+120,2020,2020-06-08,Netherlands,Outside USA,1,1,0,0,0,1,3,0,0,0,No Autopilot claim,True,False,False,False,False,Monday,6,2020-06
+119,2020,2020-05-25,USA,CA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Monday,5,2020-05
+118,2020,2020-05-14,USA,CA,1,0,0,1,0,0,3,1,0,1,"Claimed, not verified",False,False,False,True,False,Thursday,5,2020-05
+117,2020,2020-05-05,USA,CA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Tuesday,5,2020-05
+116,2020,2020-05-04,Norway,Outside USA,1,0,0,1,0,0,S,1,1,1,Verified Autopilot,False,False,False,True,False,Monday,5,2020-05
+115,2020,2020-04-24,Netherlands,Outside USA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Friday,4,2020-04
+114,2020,2020-04-03,Taiwan,Outside USA,1,1,0,0,0,1,3,0,0,0,No Autopilot claim,True,False,False,False,False,Friday,4,2020-04
+113,2020,2020-04-01,USA,OH,1,1,0,0,0,1,3,0,0,0,No Autopilot claim,True,False,False,False,False,Wednesday,4,2020-04
+112,2020,2020-03-08,USA,GA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Sunday,3,2020-03
+111,2020,2020-03-04,Netherlands,Outside USA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Wednesday,3,2020-03
+110,2020,2020-02-24,USA,CA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Monday,2,2020-02
+109,2020,2020-02-24,Canada,Outside USA,3,1,2,0,0,3,3,0,0,0,No Autopilot claim,True,False,False,False,True,Monday,2,2020-02
+108,2020,2020-01-31,USA,FL,1,0,0,1,0,0,3,0,0,0,No Autopilot claim,False,False,False,True,False,Friday,1,2020-01
+107,2020,2020-01-26,USA,NJ,1,0,0,1,0,0,X,0,0,0,No Autopilot claim,False,False,False,True,False,Sunday,1,2020-01
+106,2020,2020-01-21,Germany,Outside USA,1,0,0,0,1,1,S,0,0,0,No Autopilot claim,False,True,False,False,False,Tuesday,1,2020-01
+105,2020,2020-01-19,Taiwan,Outside USA,1,0,0,0,1,1,X,0,0,0,No Autopilot claim,False,True,False,False,False,Sunday,1,2020-01
+104,2020,2020-01-18,USA,CA,1,1,0,0,0,1,S,0,0,0,No Autopilot claim,True,False,False,False,False,Saturday,1,2020-01
+103,2020,2020-01-05,USA,UT,2,0,0,2,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,True,Sunday,1,2020-01
+102,2020,2020-01-04,USA,FL,1,0,0,1,0,0,3,0,0,0,No Autopilot claim,False,False,False,True,False,Saturday,1,2020-01
+101,2019,2019-12-29,USA,IN,1,0,1,0,0,1,3,1,1,1,Verified Autopilot,True,False,False,False,False,Sunday,12,2019-12
+100,2019,2019-12-29,USA,CA,2,0,0,2,0,0,S,2,2,2,Verified Autopilot,False,False,False,True,True,Sunday,12,2019-12
+99,2019,2019-12-23,Slovenia,Outside USA,1,0,0,1,0,0,S,0,0,0,No Autopilot claim,False,False,False,True,False,Monday,12,2019-12
+98,2019,2019-12-19,USA,FL,2,1,1,0,0,2,Unknown,0,0,0,No Autopilot claim,True,False,False,False,True,Thursday,12,2019-12
+97,2019,2019-12-11,USA,CA,1,0,0,1,0,0,X,0,0,0,No Autopilot claim,False,False,False,True,False,Wednesday,12,2019-12
+96,2019,2019-12-10,USA,NV,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Tuesday,12,2019-12
+95,2019,2019-12-01,USA,TX,2,0,0,2,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,True,Sunday,12,2019-12
+94,2019,2019-11-24,Taiwan,Outside USA,1,1,0,0,0,1,3,0,0,0,No Autopilot claim,True,False,False,False,False,Sunday,11,2019-11
+93,2019,2019-11-22,USA,CA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Friday,11,2019-11
+92,2019,2019-11-21,USA,CA,1,0,0,0,1,1,S,0,0,0,No Autopilot claim,False,True,False,False,False,Thursday,11,2019-11
+91,2019,2019-11-20,Austria,Outside USA,1,1,0,0,0,1,3,0,0,0,No Autopilot claim,True,False,False,False,False,Wednesday,11,2019-11
+90,2019,2019-11-20,USA,FL,1,1,0,0,0,1,3,0,0,0,No Autopilot claim,True,False,False,False,False,Wednesday,11,2019-11
+89,2019,2019-11-20,USA,CA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Wednesday,11,2019-11
+88,2019,2019-11-14,Germany,Outside USA,1,0,0,0,1,1,3,0,0,0,No Autopilot claim,False,True,False,False,False,Thursday,11,2019-11
+87,2019,2019-11-10,USA,FL,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Sunday,11,2019-11
+86,2019,2019-11-07,USA,CA,1,0,0,1,0,0,3,0,0,0,No Autopilot claim,False,False,False,True,False,Thursday,11,2019-11
+85,2019,2019-11-01,Norway,Outside USA,1,0,0,0,0,0,S,0,0,0,No Autopilot claim,False,False,False,False,False,Friday,11,2019-11
+84,2019,2019-10-19,USA,PA,1,0,0,1,0,0,X,1,0,1,"Claimed, not verified",False,False,False,True,False,Saturday,10,2019-10
+83,2019,2019-10-17,Germany,Outside USA,1,0,0,1,0,0,S,0,0,0,No Autopilot claim,False,False,False,True,False,Thursday,10,2019-10
+82,2019,2019-10-12,USA,CA,1,0,0,1,0,0,S,0,0,0,No Autopilot claim,False,False,False,True,False,Saturday,10,2019-10
+81,2019,2019-09-22,USA,NV,1,0,0,1,0,0,3,0,0,0,No Autopilot claim,False,False,False,True,False,Sunday,9,2019-09
+80,2019,2019-09-17,USA,FL,1,1,0,0,0,1,Unknown,1,0,0,"Claimed, not verified",True,False,False,False,False,Tuesday,9,2019-09
+79,2019,2019-09-11,USA,OH,1,0,0,1,0,0,S,0,0,0,No Autopilot claim,False,False,False,True,False,Wednesday,9,2019-09
+78,2019,2019-09-11,USA,VA,1,0,0,1,0,0,S,0,0,0,No Autopilot claim,False,False,False,True,False,Wednesday,9,2019-09
+77,2019,2019-09-08,USA,CA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Sunday,9,2019-09
+76,2019,2019-09-07,USA,PA,1,0,1,0,0,1,3,0,0,0,No Autopilot claim,True,False,False,False,False,Saturday,9,2019-09
+75,2019,2019-09-01,Germany,Outside USA,2,0,0,2,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,True,Sunday,9,2019-09
+74,2019,2019-08-24,USA,CA,1,0,0,1,0,0,3,1,1,1,Verified Autopilot,False,False,False,True,False,Saturday,8,2019-08
+73,2019,2019-08-15,Germany,Outside USA,1,0,0,1,0,0,S,0,0,0,No Autopilot claim,False,False,False,True,False,Thursday,8,2019-08
+72,2019,2019-07-21,USA,DE,1,0,0,0,1,1,3,0,0,0,No Autopilot claim,False,True,False,False,False,Sunday,7,2019-07
+71,2019,2019-07-21,USA,CA,1,0,0,0,1,1,3,0,0,0,No Autopilot claim,False,True,False,False,False,Sunday,7,2019-07
+70,2019,2019-07-13,USA,CA,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Saturday,7,2019-07
+69,2019,2019-07-08,USA,IA,1,0,0,1,0,0,S,0,0,0,No Autopilot claim,False,False,False,True,False,Monday,7,2019-07
+68,2019,2019-06-30,USA,CA,1,1,0,0,0,1,3,1,0,0,"Claimed, not verified",True,False,False,False,False,Sunday,6,2019-06
+67,2019,2019-06-07,Ukraine,Outside USA,1,0,1,0,0,1,X,0,0,0,No Autopilot claim,True,False,False,False,False,Friday,6,2019-06
+66,2019,2019-06-04,USA,CA,1,0,0,1,0,0,S,0,0,0,No Autopilot claim,False,False,False,True,False,Tuesday,6,2019-06
+65,2019,2019-05-31,USA,CA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Friday,5,2019-05
+64,2019,2019-04-30,Spain,Outside USA,1,0,0,1,0,0,S,0,0,0,No Autopilot claim,False,False,False,True,False,Tuesday,4,2019-04
+63,2019,2019-04-25,USA,FL,1,0,0,0,1,1,S,1,1,1,Verified Autopilot,False,True,False,False,False,Thursday,4,2019-04
+62,2019,2019-04-15,USA,CA,1,0,1,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Monday,4,2019-04
+61,2019,2019-03-18,Canada,Outside USA,1,1,0,0,0,1,X,0,0,0,No Autopilot claim,True,False,False,False,False,Monday,3,2019-03
+60,2019,2019-03-10,USA,FL,1,0,1,0,0,1,3,0,0,0,No Autopilot claim,True,False,False,False,False,Sunday,3,2019-03
+59,2019,2019-03-01,USA,FL,1,1,0,0,0,1,3,1,1,1,Verified Autopilot,True,False,False,False,False,Friday,3,2019-03
+58,2019,2019-02-24,USA,FL,1,1,0,0,0,1,S,0,0,0,No Autopilot claim,True,False,False,False,False,Sunday,2,2019-02
+57,2019,2019-02-18,USA,CA,1,1,0,0,0,1,S,0,0,0,No Autopilot claim,True,False,False,False,False,Monday,2,2019-02
+56,2019,2019-01-30,Netherlands,Outside USA,1,0,0,1,0,0,S,1,0,0,"Claimed, not verified",False,False,False,True,False,Wednesday,1,2019-01
+55,2018,2018-12-30,USA,VA,1,1,0,0,0,1,3,0,0,0,No Autopilot claim,True,False,False,False,False,Sunday,12,2018-12
+54,2018,2018-12-26,USA,NH,1,0,1,0,0,1,X,0,0,0,No Autopilot claim,True,False,False,False,False,Wednesday,12,2018-12
+53,2018,2018-11-15,Denmark,Outside USA,1,0,0,1,0,0,S,0,0,0,No Autopilot claim,False,False,False,True,False,Thursday,11,2018-11
+52,2018,2018-11-10,USA,FL,1,0,0,1,0,0,X,0,0,0,No Autopilot claim,False,False,False,True,False,Saturday,11,2018-11
+51,2018,2018-11-09,USA,CA,2,0,2,0,0,2,S,0,0,0,No Autopilot claim,True,False,False,False,True,Friday,11,2018-11
+50,2018,2018-10-26,Canada,Outside USA,1,0,1,0,0,1,S,0,0,0,No Autopilot claim,True,False,False,False,False,Friday,10,2018-10
+49,2018,2018-09-21,USA,CA,1,1,0,0,0,1,S,0,0,0,No Autopilot claim,True,False,False,False,False,Friday,9,2018-09
+48,2018,2018-09-15,Japan,Outside USA,2,0,0,2,0,0,X,0,0,0,No Autopilot claim,False,False,False,True,True,Saturday,9,2018-09
+47,2018,2018-08-04,Netherlands,Outside USA,1,0,1,0,0,1,S,0,0,0,No Autopilot claim,True,False,False,False,False,Saturday,8,2018-08
+46,2018,2018-07-24,USA,MO,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Tuesday,7,2018-07
+45,2018,2018-05-20,USA,CA,1,1,0,0,0,1,S,0,0,0,No Autopilot claim,True,False,False,False,False,Sunday,5,2018-05
+44,2018,2018-05-10,Switzerland,Outside USA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Thursday,5,2018-05
+43,2018,2018-05-08,USA,FL,2,1,1,0,0,2,S,0,0,0,No Autopilot claim,True,False,False,False,True,Tuesday,5,2018-05
+42,2018,2018-04-29,Japan,Outside USA,1,0,0,1,0,0,X,1,1,1,Verified Autopilot,False,False,False,True,False,Sunday,4,2018-04
+41,2018,2018-04-28,USA,OH,1,0,1,0,0,1,S,0,0,0,No Autopilot claim,True,False,False,False,False,Saturday,4,2018-04
+40,2018,2018-03-23,USA,CA,1,1,0,0,0,1,Unknown,1,1,1,Verified Autopilot,True,False,False,False,False,Friday,3,2018-03
+39,2018,2018-03-12,China,Outside USA,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Monday,3,2018-03
+38,2018,2018-03-12,Norway,Outside USA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Monday,3,2018-03
+37,2017,2017-11-22,Switzerland,Outside USA,1,0,0,1,0,0,S,0,0,0,No Autopilot claim,False,False,False,True,False,Wednesday,11,2017-11
+36,2017,2017-11-14,Australia,Outside USA,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Tuesday,11,2017-11
+35,2017,2017-09-24,USA,TN,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Sunday,9,2017-09
+34,2017,2017-08-13,USA,AZ,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Sunday,8,2017-08
+33,2017,2017-07-21,USA,AZ,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Friday,7,2017-07
+32,2017,2017-06-25,USA,CA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Sunday,6,2017-06
+31,2017,2017-06-10,USA,HI,1,0,0,1,0,0,S,0,0,0,No Autopilot claim,False,False,False,True,False,Saturday,6,2017-06
+30,2017,2017-05-11,USA,FL,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Thursday,5,2017-05
+29,2017,2017-04-26,Norway,Outside USA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Wednesday,4,2017-04
+28,2017,2017-03-13,USA,CA,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Monday,3,2017-03
+27,2017,2017-01-17,Germany,Outside USA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Tuesday,1,2017-01
+26,2016,2016-12-20,USA,CA,1,0,0,0,1,1,X,0,0,0,No Autopilot claim,False,True,False,False,False,Tuesday,12,2016-12
+25,2016,2016-11-23,USA,IL,1,1,0,0,0,1,S,0,0,0,No Autopilot claim,True,False,False,False,False,Wednesday,11,2016-11
+24,2016,2016-11-03,USA,IN,2,1,1,0,0,2,Unknown,0,0,0,No Autopilot claim,True,False,False,False,True,Thursday,11,2016-11
+23,2016,2016-10-10,USA,NH,1,0,0,1,0,0,S,0,0,0,No Autopilot claim,False,False,False,True,False,Monday,10,2016-10
+22,2016,2016-10-07,USA,CA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Friday,10,2016-10
+21,2016,2016-09-07,Netherlands,Outside USA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Wednesday,9,2016-09
+20,2016,2016-09-01,USA,FL,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Thursday,9,2016-09
+19,2016,2016-08-15,USA,CA,1,0,1,0,0,1,S,0,0,0,No Autopilot claim,True,False,False,False,False,Monday,8,2016-08
+18,2016,2016-07-29,USA,FL,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Friday,7,2016-07
+17,2016,2016-07-22,USA,CA,1,0,0,1,0,0,S,0,0,0,No Autopilot claim,False,False,False,True,False,Friday,7,2016-07
+16,2016,2016-06-08,USA,HI,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Wednesday,6,2016-06
+15,2016,2016-05-07,USA,FL,1,1,0,0,0,1,Unknown,1,1,1,Verified Autopilot,True,False,False,False,False,Saturday,5,2016-05
+14,2016,2016-04-22,USA,CA,1,0,0,0,1,1,S,0,0,0,No Autopilot claim,False,True,False,False,False,Friday,4,2016-04
+13,2016,2016-04-08,USA,OH,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Friday,4,2016-04
+12,2016,2016-01-20,China,Outside USA,1,1,0,0,0,1,S,1,1,1,Verified Autopilot,True,False,False,False,False,Wednesday,1,2016-01
+11,2015,2015-12-28,USA,TX,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Monday,12,2015-12
+10,2015,2015-12-22,Canada,Outside USA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Tuesday,12,2015-12
+9,2015,2015-11-18,USA,CA,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Wednesday,11,2015-11
+8,2015,2015-06-22,USA,CA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Monday,6,2015-06
+7,2015,2015-01-22,USA,CA,1,1,0,0,0,1,S,0,0,0,No Autopilot claim,True,False,False,False,False,Thursday,1,2015-01
+6,2014,2014-12-30,USA,CA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Tuesday,12,2014-12
+5,2014,2014-07-14,USA,CA,1,0,0,1,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,False,Monday,7,2014-07
+4,2014,2014-07-04,USA,CA,1,1,0,0,0,1,Unknown,0,0,0,No Autopilot claim,True,False,False,False,False,Friday,7,2014-07
+3,2014,2014-07-04,USA,CA,3,0,0,3,0,0,Unknown,0,0,0,No Autopilot claim,False,False,False,True,True,Friday,7,2014-07
+2,2013,2013-11-02,USA,CA,1,0,0,0,1,1,Unknown,0,0,0,No Autopilot claim,False,True,False,False,False,Saturday,11,2013-11
+1,2013,2013-04-02,USA,CA,2,0,0,2,0,0,S,0,0,0,No Autopilot claim,False,False,False,True,True,Tuesday,4,2013-04

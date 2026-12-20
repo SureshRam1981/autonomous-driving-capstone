@@ -1,0 +1,13 @@
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+data/raw/
+data/images/
+data/splits/
+data/Part 1/
+data/Part 2/
+models/a1_custom_cnn.keras
+models/a2_mobilenetv2.keras
+models/a3_retinanet.keras
+*.zip

@@ -1,0 +1,34 @@
+# Autonomous Driving Capstone - all dependencies (versions recorded from the working .venv, Subtask 32)
+# Install:  pip install -r requirements.txt
+
+# Deep learning (CPU)
+tensorflow==2.22.0
+keras==3.16.0
+keras-hub==0.34.1
+
+# Images, data, metrics
+opencv-python==5.1.0.95
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.10.0
+pycocotools==2.0.11
+
+# Charts and the web app
+matplotlib==3.11.2
+seaborn==0.13.2
+plotly==7.2.0
+streamlit==1.68.0
+
+# Notebooks
+ipykernel==7.4.0
+nbclient==0.11.0
+nbformat==5.11.1
+
+# Optional: only needed if the deployed model is hosted on the Hugging Face Hub (model file over 100 MB)
+huggingface_hub==2.8.0
+
+# For Streamlit Community Cloud, make a copy of this file and swap:
+#   tensorflow          -> tensorflow-cpu
+#   opencv-python       -> opencv-python-headless
+# and drop the notebook-only packages (matplotlib, seaborn, pycocotools, ipykernel, nbclient, nbformat).
+# keep keras-hub only if RetinaNet is the deployed model.
