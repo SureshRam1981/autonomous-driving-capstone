@@ -25,6 +25,8 @@ The images are not in the repo (`.gitignore`). Names of the people in the Tesla 
 | Imbalance | class weights | class weights | focal loss |
 | Notebook | `02_custom_cnn` | `03_transfer_learning` | `04_retinanet` |
 
+**Current status.** Approaches 1 and 2 are trained and compared; **Approach 2 (MobileNetV2) is deployed** (accuracy 0.65, macro F1 0.37). Both predict one box per image (the largest vehicle), so crowded scenes are only partly covered. Approach 3 (RetinaNet), which finds every vehicle, was not trained on the laptop; run `colab/train_retinanet_colab.ipynb` on a free Colab GPU to train it, compare it and host the model on the Hugging Face Hub (set `HF_REPO` in `app.py`).
+
 Results (accuracy, macro F1, IoU, mAP, CPU time, file size) are written by `05_evaluation.ipynb` to `outputs/model_comparison.csv`, and the written deployment decision to `outputs/model_decision.md`. Tab 1 shows the same table.
 
 ## Findings (Part 2)
